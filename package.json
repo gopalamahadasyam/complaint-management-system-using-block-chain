@@ -1,0 +1,23 @@
+{
+  "name": "police-complaint-system",
+  "version": "1.0.0",
+  "description": "Police Complaint Management System using Blockchain Technology",
+  "private": true,
+  "scripts": {
+    "hardhat:node": "hardhat node",
+    "hardhat:test": "hardhat test",
+    "hardhat:deploy": "hardhat run scripts/deploy.js --network localhost",
+    "hardhat:console": "hardhat console --network localhost",
+    "start:backend": "cd backend && npm run start",
+    "start:frontend": "cd frontend && npm run dev",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.17.0",
+    "dotenv": "^16.3.1"
+  },
+  "dependencies": {
+    "ethers": "^6.7.1"
+  }
+}
